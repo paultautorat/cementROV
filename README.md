@@ -1,6 +1,9 @@
 # cementROV
 
-Python implementation of ROV model used to simulate investment decisions in the European cement indsutry.
+Repository for publication:
+Tautorat, P., Sultani, D., Ljubic, N. et al. Decarbonizing the EU cement industry under technology and policy uncertainty. Nat Commun (2026). https://doi.org/10.1038/s41467-026-76611-3
+
+Python implementation of ROV model used to simulate investment decisions in the European cement industry.
 
 
 
